@@ -1,0 +1,454 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Team Evil Syndicate — FKDC Season 9 EV Kart Racing Team from NIT Andhra Pradesh">
+  <title>Team Evil Syndicate — FKDC Season 9</title>
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,600&display=swap" rel="stylesheet">
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-testid="page-root">
+
+  <!-- ══════════ NAVIGATION ══════════ -->
+  <nav data-testid="site-nav">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <span class="nav-logo-dot"></span>
+        TES
+      </a>
+      <ul class="nav-links">
+        <li><a href="#team">Team</a></li>
+        <li><a href="#sponsors">Sponsors</a></li>
+        <li><a href="#highlights">Highlights</a></li>
+        <li><a href="#technical">Technical</a></li>
+        <li><a href="#acknowledgements">Acknowledgements</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ══════════ HERO ══════════ -->
+  <section id="hero" data-testid="hero-section">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-inner">
+
+      <!-- Left: Kart image with 3D tilt -->
+      <div class="kart-container fade-in" id="kartContainer" data-testid="kart-container">
+        <div class="kart-inner" id="kartInner">
+          <img
+            src="kart.png"
+            alt="Team Evil Syndicate EV Kart #13 at FKDC Season 9"
+            class="kart-img"
+            loading="eager"
+          >
+        </div>
+        <div class="kart-badge-row">
+          <div class="kart-stat"><span>72V</span> BLDC Powertrain</div>
+          <div class="kart-stat"><span>80 Ah</span> Battery Pack</div>
+          <div class="kart-stat"><span>#13</span> Race Number</div>
+        </div>
+      </div>
+
+      <!-- Right: Team info -->
+      <div class="hero-text">
+        <div class="hero-eyebrow fade-in d1">FKDC Season 9 &middot; EV Kart Racing</div>
+        <h1 class="hero-h1 fade-in d2">
+          Team<br>
+          <span class="line-evil">Evil</span><br>
+          Syndicate
+        </h1>
+        <p class="hero-sub fade-in d3">Motorsport &middot; FKDC Season 9 &middot; EV Kart Racing</p>
+
+        <div class="hero-badges fade-in d3">
+          <div class="badge" data-testid="badge-air7">
+            <span class="badge-num">7</span>
+            <div>
+              <div style="color:var(--accent);font-weight:700;font-size:0.8rem;">AIR 7</div>
+              <div>Overall Standing</div>
+            </div>
+          </div>
+          <div class="badge" data-testid="badge-air5">
+            <span class="badge-num">5</span>
+            <div>
+              <div style="color:var(--accent);font-weight:700;font-size:0.8rem;">AIR 5</div>
+              <div>Endurance Race</div>
+            </div>
+          </div>
+        </div>
+
+        <p class="hero-desc fade-in d4">
+          The team successfully cleared all major static and technical inspection rounds at FKDC Season 9.
+          The kart complied with EV safety requirements including dual kill-switch mechanisms, brake over-travel
+          switch, insulation tests and EV safety checks. The kart performed reliably during dynamic rounds,
+          showcasing stable handling, efficient power delivery and structural robustness.
+        </p>
+
+        <div class="hero-season-tag fade-in d5">NIT Andhra Pradesh &nbsp;&middot;&nbsp; FKDC Season 9</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ TEAM MEMBERS ══════════ -->
+  <section id="team" data-testid="team-section">
+    <div class="container">
+      <div class="section-tag fade-in">Our People</div>
+      <h2 class="section-title fade-in d1">Our <span class="acc">Team</span></h2>
+      <div class="section-bar fade-in d2"></div>
+
+      <div class="team-grid">
+
+        <div class="team-card fade-in" data-testid="team-member-card">
+          <div class="avatar" style="background:#e63030;">SD</div>
+          <div class="team-info">
+            <div class="team-name">Surojit Das</div>
+            <div class="team-role">Team Captain</div>
+            <div class="team-desc">Leadership, chassis design and steering geometry</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d1" data-testid="team-member-card">
+          <div class="avatar" style="background:#c0392b;">HM</div>
+          <div class="team-info">
+            <div class="team-name">Harshil Vijay Mehta</div>
+            <div class="team-role">Team Manager</div>
+            <div class="team-desc">Operations, coordination and brake system lead</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d2" data-testid="team-member-card">
+          <div class="avatar" style="background:#e67e22;">MK</div>
+          <div class="team-info">
+            <div class="team-name">Mohammed Kaif Khan</div>
+            <div class="team-role">Chassis &amp; Steering</div>
+            <div class="team-desc">Chassis design, steering geometry &amp; fabrication lead</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d3" data-testid="team-member-card">
+          <div class="avatar" style="background:#7d3c98;">VO</div>
+          <div class="team-info">
+            <div class="team-name">Vivekananda Ojha</div>
+            <div class="team-role">Structural Analysis</div>
+            <div class="team-desc">FEA and chassis optimisation, fabrication support</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d1" data-testid="team-member-card">
+          <div class="avatar" style="background:#1a5276;">AS</div>
+          <div class="team-info">
+            <div class="team-name">Atharva Sonawane</div>
+            <div class="team-role">CFD Team</div>
+            <div class="team-desc">Aerodynamic and power-efficiency simulations</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d2" data-testid="team-member-card">
+          <div class="avatar" style="background:#1e8449;">SS</div>
+          <div class="team-info">
+            <div class="team-name">Shaswat Shrey</div>
+            <div class="team-role">CFD Team</div>
+            <div class="team-desc">CFD analysis, meshing and post-processing</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d3" data-testid="team-member-card">
+          <div class="avatar" style="background:#e63030;">AR</div>
+          <div class="team-info">
+            <div class="team-name">Aditya Raval</div>
+            <div class="team-role">Vehicle Dynamics</div>
+            <div class="team-desc">Dynamics analysis and bodywork design and installation</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d1" data-testid="team-member-card">
+          <div class="avatar" style="background:#d35400;">SS</div>
+          <div class="team-info">
+            <div class="team-name">Samip Singh</div>
+            <div class="team-role">Vehicle Dynamics</div>
+            <div class="team-desc">Handling analysis and driver (Driver 2)</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d2" data-testid="team-member-card">
+          <div class="avatar" style="background:#7d3c98;">BK</div>
+          <div class="team-info">
+            <div class="team-name">B. Kishan</div>
+            <div class="team-role">Electrical Lead</div>
+            <div class="team-desc">Powertrain, electrical systems integration and Driver 1</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d3" data-testid="team-member-card">
+          <div class="avatar" style="background:#1a5276;">SD</div>
+          <div class="team-info">
+            <div class="team-name">Soumyadip Das</div>
+            <div class="team-role">Electrical Team</div>
+            <div class="team-desc">Primary and auxiliary electrical systems</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d1" data-testid="team-member-card">
+          <div class="avatar" style="background:#e63030;">HS</div>
+          <div class="team-info">
+            <div class="team-name">Heerekar Snehashree</div>
+            <div class="team-role">Electrical Team</div>
+            <div class="team-desc">Electrical subsystem support</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d2" data-testid="team-member-card">
+          <div class="avatar" style="background:#0e6655;">MN</div>
+          <div class="team-info">
+            <div class="team-name">Mohammed Naveedh M</div>
+            <div class="team-role">Documentation</div>
+            <div class="team-desc">All event and technical documentation, report drafting</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d3" data-testid="team-member-card">
+          <div class="avatar" style="background:#c0392b;">VR</div>
+          <div class="team-info">
+            <div class="team-name">Vinuthna Ronanki</div>
+            <div class="team-role">Procurement</div>
+            <div class="team-desc">Procurement, sponsorship documentation and merchandise</div>
+          </div>
+        </div>
+
+        <div class="team-card fade-in d1" data-testid="team-member-card">
+          <div class="avatar" style="background:#e67e22;">SC</div>
+          <div class="team-info">
+            <div class="team-name">Siddhesh Choure</div>
+            <div class="team-role">Media</div>
+            <div class="team-desc">Social media, outreach and team branding</div>
+          </div>
+        </div>
+
+      </div><!-- /team-grid -->
+
+      <!-- Team Photo -->
+      <div class="team-photo-wrap fade-in" data-testid="team-photo-container">
+        <img
+          src="Team_Photo_1.jpeg"
+          alt="Team Evil Syndicate — FKDC Season 9 group photo at the race track"
+          loading="lazy"
+        >
+        <div class="team-photo-caption">
+          Team Evil Syndicate &mdash; FKDC Season 9 &nbsp;&middot;&nbsp; NIT Andhra Pradesh &nbsp;&middot;&nbsp; Race Day
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ══════════ SPONSORS ══════════ -->
+  <section id="sponsors" data-testid="sponsors-section">
+    <div class="container">
+      <div class="section-tag fade-in">Partners &amp; Support</div>
+      <h2 class="section-title fade-in d1">Our <span class="acc">Sponsors</span></h2>
+      <div class="section-bar fade-in d2"></div>
+
+      <div class="sponsors-grid">
+
+        <div class="sponsor-card fade-in d1" data-testid="sponsor-logo">
+          <div class="sponsor-circle">ANSYS</div>
+          <div class="sponsor-name">Ansys</div>
+          <div class="sponsor-desc">Provided software for FEA and CFD simulations throughout the design process.</div>
+        </div>
+
+        <div class="sponsor-card fade-in d2" data-testid="sponsor-logo">
+          <div class="sponsor-circle">IMPACT<br>SAPIENS</div>
+          <div class="sponsor-name">Impact Sapiens</div>
+          <div class="sponsor-desc">Sponsored &#8377;5,000 towards the project, supporting team operations.</div>
+        </div>
+
+        <div class="sponsor-card fade-in d3" data-testid="sponsor-logo">
+          <div class="sponsor-circle">BIG<br>SNACK</div>
+          <div class="sponsor-name">Big Snack Co.</div>
+          <div class="sponsor-desc">Provided the team jersey and air-shipped it ensuring timely delivery for race day.</div>
+        </div>
+
+        <div class="sponsor-card fade-in d4" data-testid="sponsor-logo">
+          <div class="sponsor-circle">MORPHINE</div>
+          <div class="sponsor-name">Morphine</div>
+          <div class="sponsor-desc">Provided driver gear and sponsorship support via discount partnership.</div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ EVENT HIGHLIGHTS ══════════ -->
+  <section id="highlights" data-testid="highlights-section">
+    <div class="container">
+      <div class="section-tag fade-in">What We Achieved</div>
+      <h2 class="section-title fade-in d1">Event <span class="acc">Highlights</span></h2>
+      <div class="section-bar fade-in d2"></div>
+
+      <ul class="highlights-list">
+        <li class="hl-item fade-in d1" data-testid="event-highlight-item">
+          <div class="hl-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path fill="var(--accent)" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 7.293a1 1 0 00-1.414 0L10 13.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5a1 1 0 000-1.414z"/>
+            </svg>
+          </div>
+          <p class="hl-text">
+            <strong>EV Design Compliance —</strong> Successfully presented a complete EV design compliant with
+            FKDC specifications including dual kill switches, battery isolation and driver safety gear arrangements.
+          </p>
+        </li>
+        <li class="hl-item fade-in d2" data-testid="event-highlight-item">
+          <div class="hl-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path fill="var(--accent)" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 7.293a1 1 0 00-1.414 0L10 13.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5a1 1 0 000-1.414z"/>
+            </svg>
+          </div>
+          <p class="hl-text">
+            <strong>Subsystem Validation —</strong> Validated major subsystems: perimeter frame, QS 138 90H BLDC
+            motor integration, 72 V / 80 Ah battery pack design and hydraulic rear disc brakes.
+          </p>
+        </li>
+        <li class="hl-item fade-in d3" data-testid="event-highlight-item">
+          <div class="hl-icon">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+              <path fill="var(--accent)" d="M12 2C6.477 2 2 6.477 2 12s4.477 10 10 10 10-4.477 10-10S17.523 2 12 2zm3.707 7.293a1 1 0 00-1.414 0L10 13.586l-1.293-1.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l5-5a1 1 0 000-1.414z"/>
+            </svg>
+          </div>
+          <p class="hl-text">
+            <strong>Pre-Event Validation —</strong> Completed static checks and in-team validation tests
+            (prototype fitment, pedal-box checks and basic braking trials) prior to the event.
+          </p>
+        </li>
+      </ul>
+
+    </div>
+  </section>
+
+  <!-- ══════════ TECHNICAL HIGHLIGHTS ══════════ -->
+  <section id="technical" data-testid="technical-section">
+    <div class="container">
+      <div class="section-tag fade-in">Engineering Excellence</div>
+      <h2 class="section-title fade-in d1">Technical <span class="acc">Highlights</span></h2>
+      <div class="section-bar fade-in d2"></div>
+
+      <div class="tech-grid">
+
+        <div class="tech-card fade-in d1" data-testid="tech-highlight-card">
+          <div class="tech-icon-ring">
+            <svg viewBox="0 0 24 24">
+              <path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/>
+            </svg>
+          </div>
+          <div class="tech-title">Electric Powertrain</div>
+          <p class="tech-desc">72 V BLDC powertrain integrated with motor controller, BMS and auxiliary systems
+            for competition-ready EV performance. QS 138 90H motor delivering precise torque control.</p>
+        </div>
+
+        <div class="tech-card fade-in d2" data-testid="tech-highlight-card">
+          <div class="tech-icon-ring">
+            <svg viewBox="0 0 24 24">
+              <polygon points="12 2 2 7 12 12 22 7 12 2"/>
+              <polyline points="2 17 12 22 22 17"/>
+              <polyline points="2 12 12 17 22 12"/>
+            </svg>
+          </div>
+          <div class="tech-title">Design Philosophy</div>
+          <p class="tech-desc">Ergonomically designed chassis validated through FEA, with iterative optimisation
+            incorporated during fabrication. Perimeter frame ensures structural rigidity under dynamic loads.</p>
+        </div>
+
+        <div class="tech-card fade-in d3" data-testid="tech-highlight-card">
+          <div class="tech-icon-ring">
+            <svg viewBox="0 0 24 24">
+              <circle cx="12" cy="12" r="3"/>
+              <path d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83"/>
+            </svg>
+          </div>
+          <div class="tech-title">Subsystem Integration</div>
+          <p class="tech-desc">Mechanical and electrical subsystems were seamlessly integrated ensuring reliability
+            throughout the event. Dual kill-switch and brake over-travel switch met all safety regulations.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ ACKNOWLEDGEMENTS ══════════ -->
+  <section id="acknowledgements" data-testid="acknowledgements-section">
+    <div class="container">
+      <div class="section-tag fade-in">With Gratitude</div>
+      <h2 class="section-title fade-in d1">Acknowledgements</h2>
+      <div class="section-bar fade-in d2"></div>
+
+      <div class="ack-inner">
+        <div class="ack-list">
+
+          <div class="ack-item fade-in d1">
+            <div class="ack-dot"></div>
+            <div class="ack-content">
+              <div class="ack-name">Dr. Karthikeya Sharma</div>
+              <div class="ack-role">Faculty Advisor &mdash; for continuous technical guidance and oversight throughout the project.</div>
+            </div>
+          </div>
+
+          <div class="ack-item fade-in d2">
+            <div class="ack-dot"></div>
+            <div class="ack-content">
+              <div class="ack-name">Dr. Tejavathu Ramesh</div>
+              <div class="ack-role">Head, EEE Department &mdash; for departmental support and facilities access.</div>
+            </div>
+          </div>
+
+          <div class="ack-item fade-in d3">
+            <div class="ack-dot"></div>
+            <div class="ack-content">
+              <div class="ack-name">Dean P&amp;D Sandeep Sir</div>
+              <div class="ack-role">For administrative support and encouragement extended to the team.</div>
+            </div>
+          </div>
+
+          <div class="ack-item fade-in d4">
+            <div class="ack-dot"></div>
+            <div class="ack-content">
+              <div class="ack-name">Mechanical &amp; Electrical Departments, NIT Andhra Pradesh</div>
+              <div class="ack-role">Workshop access, machining resources and lab support that made the build possible.</div>
+            </div>
+          </div>
+
+          <div class="ack-item fade-in d5">
+            <div class="ack-dot"></div>
+            <div class="ack-content">
+              <div class="ack-name">All Team Members, Lab Technicians &amp; Peer Contributors</div>
+              <div class="ack-role">For their unwavering dedication, hard work and collaborative spirit that drove this team forward.</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════ FOOTER ══════════ -->
+  <footer data-testid="site-footer">
+    <div class="footer-logo">
+      Team <span class="acc">Evil Syndicate</span> &nbsp;&middot;&nbsp; FKDC Season 9 &nbsp;&middot;&nbsp; NIT Andhra Pradesh
+    </div>
+    <div class="footer-sub">© 2026 Team Evil Syndicate. All Rights Reserved</div>
+  </footer>
+
+  <!-- ══════════ Scroll-to-Top ══════════ -->
+  <button id="scrollTop" aria-label="Scroll to top">
+    <svg viewBox="0 0 24 24"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
